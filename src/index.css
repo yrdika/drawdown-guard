@@ -1,0 +1,51 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "IBM Plex Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, monospace;
+  --color-ink: #071018;
+  --color-panel: #0e1a27;
+  --color-panel-2: #132233;
+  --color-line: #24384d;
+  --color-mist: #d7e2ee;
+  --color-mute: #8aa0b8;
+  --color-emerald: #34d399;
+  --color-amber: #fbbf24;
+  --color-crimson: #fb7185;
+  --color-sky: #7dd3fc;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  background:
+    radial-gradient(1200px 500px at 10% -10%, rgba(52, 211, 153, 0.08), transparent 50%),
+    radial-gradient(900px 400px at 100% 0%, rgba(251, 191, 36, 0.06), transparent 45%),
+    #071018;
+  color: #d7e2ee;
+  font-family: var(--font-sans);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+button,
+input,
+select {
+  font: inherit;
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+::-webkit-scrollbar-thumb {
+  background: #2a4158;
+  border-radius: 999px;
+}
